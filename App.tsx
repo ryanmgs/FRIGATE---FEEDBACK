@@ -263,10 +263,16 @@ function AdminLogin({ onLogin }: { onLogin: (email: string, password: string) =>
     event.preventDefault();
     setLoading(true);
     setError("");
-    try {
+       try {
       await onLogin(email, password);
-    } catch {
-      setError("E-mail ou senha inválidos. Confira os dados e tente novamente.");
+    } catch (error) {
+      console.error("Erro no login:", error);
+
+      setError(
+        error instanceof Error
+          ? `Erro de autenticação: ${error.message}`
+          : "Não foi possível realizar o login."
+      );
     } finally {
       setLoading(false);
     }
