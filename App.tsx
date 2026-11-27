@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { QRCodeCanvas } from "qrcode.react";
 import type { Session } from "@supabase/supabase-js";
-import { supabase, supabaseConfigured } from "./lib/supabase";
+import { supabase, supabaseConfigured } from "./supabase";
 
 type ResponseRow = {
   id: string;
