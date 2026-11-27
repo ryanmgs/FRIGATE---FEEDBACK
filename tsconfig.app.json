@@ -17,7 +17,7 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": [
+ "include": [
   "App.tsx",
   "main.tsx",
   "supabase.ts",
